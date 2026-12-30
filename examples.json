@@ -1,0 +1,26 @@
+{
+  "documents": {
+    "power-quick": "battery backup battery runtime power outage uninterruptible supply",
+    "power-guide": "uninterruptible supply runtime during outages ups sizing duration",
+    "power-safety": "ups uninterruptible supply runtime calculate duration consumption",
+    "battery-tools": "battery drill battery power charging pack tool storage",
+    "rack-quick": "bike racks bicycle parking secure frame lock",
+    "rack-guide": "bicycle parking secure frame mounting lock register cycle storage",
+    "rack-map": "cycle storage bicycle parking locker frame secure lock station",
+    "rack-other": "server rack ventilation frame brackets storage",
+    "sound-quick": "quiet room quiet room acoustics sound absorption panels",
+    "sound-guide": "acoustics reverberation sound absorption treatment wall panels",
+    "sound-notes": "sound absorption panels improve acoustics and reverberation",
+    "sound-other": "quiet room room booking silence policy visitors",
+    "pipe-quick": "leak sensor water water alarm probe valve",
+    "pipe-guide": "water detector probe valve shutoff warning moisture",
+    "pipe-other": "water leak roof rain gutter drain maintenance",
+    "water-meter": "read water utility meter flow usage billing"
+  },
+  "queries": [
+    {"text": "battery backup", "relevant": ["power-quick", "power-guide", "power-safety"]},
+    {"text": "bike racks", "relevant": ["rack-quick", "rack-guide", "rack-map"]},
+    {"text": "quiet room", "relevant": ["sound-quick", "sound-guide", "sound-notes"]},
+    {"text": "water leak", "relevant": ["pipe-quick", "pipe-guide"]}
+  ]
+}

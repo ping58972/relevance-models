@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "queries": 4,
+    "documents": 16,
+    "mean_ndcg_at_5": {
+      "Query likelihood": 0.5818892418041142,
+      "RM1": 0.9530127177673411,
+      "RM3": 0.932942915054388
+    }
+  },
+  "per_query": [
+    {
+      "query": "battery backup",
+      "relevant": [
+        "power-quick",
+        "power-guide",
+        "power-safety"
+      ],
+      "feedback": [
+        "power-quick",
+        "battery-tools"
+      ],
+      "models": {
+        "Query likelihood": {
+          "battery": 0.5,
+          "backup": 0.5
+        },
+        "RM1": {
+          "battery": 0.35079420127364097,
+          "power": 0.17539710063682049,
+          "runtime": 0.15793623269651288,
+          "supply": 0.15793623269651288,
+          "uninterruptible": 0.15793623269651288
+        },
+        "RM3": {
+          "backup": 0.225,
+          "battery": 0.4179368107005026,
+          "power": 0.09646840535025128,
+          "runtime": 0.0868649279830821,
+          "supply": 0.0868649279830821,
+          "uninterruptible": 0.0868649279830821
+        }
+      },
+      "rankings": {
+        "Query likelihood": [
+          "power-quick",
+          "battery-tools",
+          "rack-other",
+          "pipe-guide",
+          "pipe-other"
+        ],
+        "RM1": [
+          "power-quick",
+          "battery-tools",
+          "power-safety",
+          "power-guide",
+          "rack-other"
+        ],
+        "RM3": [
+          "power-quick",
+          "battery-tools",
+          "power-safety",
+          "power-guide",
+          "rack-other"
+        ]
+      },
+      "ndcg_at_5": {
+        "Query likelihood": 0.46927872602275644,
+        "RM1": 0.9060254355346823,
+        "RM3": 0.9060254355346823
+      }
+    },
+    {
+      "query": "bike racks",
+      "relevant": [
+        "rack-quick",
+        "rack-guide",
+        "rack-map"
+      ],
+      "feedback": [
+        "rack-quick",
+        "rack-other"
+      ],
+      "models": {
+        "Query likelihood": {
+          "bike": 0.5,
+          "racks": 0.5
+        },
+        "RM1": {
+          "frame": 0.22863147001636003,
+          "bicycle": 0.19284213249590998,
+          "lock": 0.19284213249590998,
+          "parking": 0.19284213249590998,
+          "secure": 0.19284213249590998
+        },
+        "RM3": {
+          "bicycle": 0.1060631728727505,
+          "bike": 0.225,
+          "frame": 0.125747308508998,
+          "lock": 0.1060631728727505,
+          "parking": 0.1060631728727505,
+          "racks": 0.225,
+          "secure": 0.1060631728727505
+        }
+      },
+      "rankings": {
+        "Query likelihood": [
+          "rack-quick",
+          "rack-other",
+          "pipe-guide",
+          "pipe-other",
+          "pipe-quick"
+        ],
+        "RM1": [
+          "rack-quick",
+          "rack-guide",
+          "rack-map",
+          "rack-other",
+          "pipe-guide"
+        ],
+        "RM3": [
+          "rack-quick",
+          "rack-guide",
+          "rack-map",
+          "rack-other",
+          "pipe-guide"
+        ]
+      },
+      "ndcg_at_5": {
+        "Query likelihood": 0.46927872602275644,
+        "RM1": 1.0,
+        "RM3": 1.0
+      }
+    },
+    {
+      "query": "quiet room",
+      "relevant": [
+        "sound-quick",
+        "sound-guide",
+        "sound-notes"
+      ],
+      "feedback": [
+        "sound-quick",
+        "sound-other"
+      ],
+      "models": {
+        "Query likelihood": {
+          "quiet": 0.5,
+          "room": 0.5
+        },
+        "RM1": {
+          "room": 0.347797238406779,
+          "quiet": 0.2672147961963087,
+          "absorption": 0.12832932179897072,
+          "acoustics": 0.12832932179897072,
+          "panels": 0.12832932179897072
+        },
+        "RM3": {
+          "absorption": 0.0705811269894339,
+          "acoustics": 0.0705811269894339,
+          "panels": 0.0705811269894339,
+          "quiet": 0.3719681379079698,
+          "room": 0.4162884811237285
+        }
+      },
+      "rankings": {
+        "Query likelihood": [
+          "sound-quick",
+          "sound-other",
+          "rack-other",
+          "pipe-guide",
+          "pipe-other"
+        ],
+        "RM1": [
+          "sound-quick",
+          "sound-other",
+          "sound-guide",
+          "sound-notes",
+          "rack-other"
+        ],
+        "RM3": [
+          "sound-quick",
+          "sound-other",
+          "sound-guide",
+          "sound-notes",
+          "rack-other"
+        ]
+      },
+      "ndcg_at_5": {
+        "Query likelihood": 0.46927872602275644,
+        "RM1": 0.9060254355346823,
+        "RM3": 0.9060254355346823
+      }
+    },
+    {
+      "query": "water leak",
+      "relevant": [
+        "pipe-quick",
+        "pipe-guide"
+      ],
+      "feedback": [
+        "pipe-quick",
+        "pipe-other"
+      ],
+      "models": {
+        "Query likelihood": {
+          "water": 0.5,
+          "leak": 0.5
+        },
+        "RM1": {
+          "water": 0.3807855000601703,
+          "leak": 0.2177322850163729,
+          "probe": 0.1411338574918135,
+          "valve": 0.1411338574918135,
+          "alarm": 0.11921449993982969
+        },
+        "RM3": {
+          "alarm": 0.06556797496690633,
+          "leak": 0.34475275675900513,
+          "probe": 0.07762362162049743,
+          "valve": 0.07762362162049743,
+          "water": 0.4344320250330937
+        }
+      },
+      "rankings": {
+        "Query likelihood": [
+          "pipe-quick",
+          "pipe-other",
+          "pipe-guide",
+          "water-meter",
+          "rack-other"
+        ],
+        "RM1": [
+          "pipe-quick",
+          "pipe-guide",
+          "pipe-other",
+          "water-meter",
+          "rack-other"
+        ],
+        "RM3": [
+          "pipe-quick",
+          "pipe-other",
+          "pipe-guide",
+          "water-meter",
+          "rack-other"
+        ]
+      },
+      "ndcg_at_5": {
+        "Query likelihood": 0.9197207891481876,
+        "RM1": 1.0,
+        "RM3": 0.9197207891481876
+      }
+    }
+  ]
+}
